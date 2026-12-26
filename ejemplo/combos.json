@@ -1,0 +1,15 @@
+{
+  "negocio": "Ferretería de ejemplo",
+  "productos": [
+    { "cod": "A1", "nombre": "Látex interior 10 l", "costo": 30000, "venta": 48400 },
+    { "cod": "A2", "nombre": "Rodillo", "costo": 3000, "venta": 7260 },
+    { "cod": "A3", "nombre": "Pincel", "costo": 1000, "venta": 3025 },
+    { "cod": "A4", "nombre": "Membrana líquida 20 kg", "costo": 60000, "venta": 84700 },
+    { "cod": "A5", "nombre": "Cinta de enmascarar", "venta": 2420 }
+  ],
+  "combos": [
+    { "id": "C1", "nombre": "Pintá tu pieza", "desc": 0.1, "items": [["A1", 1], ["A2", 1], ["A3", 1]] },
+    { "id": "C2", "nombre": "Techo listo", "desc": 0.2, "items": [["A4", 1], ["A2", 1]] },
+    { "id": "C3", "nombre": "Retoque rápido", "desc": 0.05, "items": [["A3", 1], ["A5", 2]] }
+  ]
+}
